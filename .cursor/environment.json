@@ -1,0 +1,11 @@
+{
+  "name": "m365-reports",
+  "install": "bash .cursor/install.sh",
+  "terminals": [
+    {
+      "name": "reports-server",
+      "command": "bash .cursor/serve-reports.sh"
+    }
+  ],
+  "ports": [8000]
+}
